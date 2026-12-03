@@ -8,7 +8,7 @@
 
 如下圖所示：
 
-<img src="img/image.jpg" width="400" alt="Average Pooling" />
+<img src="docs/images/average_pooling_example.jpg" width="400" alt="Average Pooling" />
 
 上圖展示了在 3x3 的陣列中，如何對每個 3x3 範圍進行平均池化，並輸出相應結果。
 
@@ -61,15 +61,19 @@
 
 ```
 Average_pooling/
-├── Average_pooling.c   # 主程式
-├── img/                # 題目說明圖片
-│   └── image.jpg
+├── src/
+│   └── average_pooling.c                 # 主程式
+├── docs/
+│   └── images/
+│       └── average_pooling_example.jpg   # 題目說明圖片
+├── .gitignore
 └── README.md
 ```
 
 ## 編譯與執行
 
 ```bash
-gcc -o average_pooling Average_pooling.c
-./average_pooling
+mkdir -p build
+gcc -o build/average_pooling src/average_pooling.c
+./build/average_pooling
 ```
