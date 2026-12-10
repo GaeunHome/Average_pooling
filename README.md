@@ -4,11 +4,11 @@
 
 ## 題目描述
 
-平均池化 (Average Pooling) 是在一個 **NxM** 的二維陣列中，給定固定大小 **PxQ** 範圍，計算該範圍內數值的平均。當 **P ≤ N** 且 **Q ≤ M** 時，進行該操作。
+平均池化 (Average Pooling) 是在一個 **NxM** 的二維陣列中，對每個位置取以它為中心、固定大小 **3x3** 的範圍，計算該範圍內數值的平均。範圍超出陣列的部分不列入計算。
 
 如下圖所示：
 
-<img src="docs/images/average_pooling_example.jpg" width="400" alt="Average Pooling" />
+<img src="docs/images/average_pooling_example.png" width="400" alt="Average Pooling" />
 
 上圖展示了在 3x3 的陣列中，如何對每個 3x3 範圍進行平均池化，並輸出相應結果。
 
@@ -31,7 +31,7 @@
 
 ## 提示
 
-- 計算過程中，必須根據 **PxQ** 範圍內數字的數量來計算平均值。
+- 計算過程中，必須根據 **3x3** 範圍內實際落在陣列中的數字數量來計算平均值。
 - 若已完成 [40422 電力維修(一)](http://140.135.65.53:8800/problem/0/40422) 或 [40423 電力維修(二)](http://140.135.65.53:8800/problem/0/40423)，可以參考這些題目的程式碼進行修改。
 
 ## 範例
@@ -72,7 +72,7 @@ Average_pooling/
 │   └── average_pooling.c                 # 主程式
 ├── docs/
 │   └── images/
-│       └── average_pooling_example.jpg   # 題目說明圖片
+│       └── average_pooling_example.png   # 題目說明圖片
 ├── .gitignore
 └── README.md
 ```
